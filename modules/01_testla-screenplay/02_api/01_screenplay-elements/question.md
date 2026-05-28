@@ -69,17 +69,6 @@ await actor.asks(
 );
 ```
 
-### getFailAsFalse
-
-*Introduced in: 0.5.0*
-
-```typescript
-public getIsFailAsFalse(): boolean
-```
-
-- **Description:** This functions is used in the internal flow. It is not meant to be used in test code.
-- **Returns:** `boolean` - Returns the internal fail as false state.
-
 import LoggingMethods from './_methods-inherited-from-using-logging.mdx'
 
 <LoggingMethods />

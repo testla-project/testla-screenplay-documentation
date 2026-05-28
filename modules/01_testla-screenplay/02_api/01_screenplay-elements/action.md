@@ -36,17 +36,6 @@ await actor.attemptsTo(
 );
 ```
 
-### getCanSkipOnFail
-
-*Introduced in: 0.5.0*
-
-```typescript
-public getCanSkipOnFail(): boolean;
-```
-
-- **Description:** This functions is used in the internal flow. It is not meant to be used in test code.
-- **Returns:** `boolean` - Returns the orSkipOnFail state
-
 ## Methods inherited from UsingAlias
 
 ### withAbilityAlias

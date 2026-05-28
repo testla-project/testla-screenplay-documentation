@@ -58,20 +58,3 @@ public withData(data: any): this {
     return this;
 }
 ```
-
-### getCallStack
-
-:::info
-This functions is used in the internal flow. It is not meant to be used in custom code.
-Its purpose is to support the core's logging capabilities.
-:::
-
-*Introduced in core: 0.4.0*
-
-```typescript
-public addToCallStack(entry: CallStackInfo): void
-```
-
-- **Description:** Gets the internal callstack.
-- **Returns:** `CallStackInfo[]` - The internal callstack state.
-
